@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eduardo & Alina — Wedding Invitation</title>
+  <title>Alina & Eduardo — Wedding Invitation</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Cormorant Garamond (serif) & Inter (sans-serif) -->
@@ -43,7 +43,7 @@
   <header class="sticky top-0 z-40 w-full bg-beige/90 backdrop-blur-md border-b border-sand">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <a href="#home" id="header-monogram" class="font-serif text-xl sm:text-2xl tracking-wide text-sage whitespace-nowrap">
-        E & A
+        A & E
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.2em] text-muted">
@@ -77,7 +77,7 @@
         </p>
 
         <h1 id="display-names" class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-wide text-ink leading-[1.06] mb-8">
-          EDUARDO <span class="italic text-lavender">&</span> ALINA
+          ALINA <span class="italic text-lavender">&</span> EDUARDO
         </h1>
 
         <!-- Arch-framed couple photo -->
@@ -85,9 +85,9 @@
           <img
             id="couple-photo"
             src="images/alina.jpeg"
-            alt="Eduardo & Alina"
+            alt="Alina & Eduardo"
             class="w-full h-full object-cover object-center rounded-[9999px_9999px_14px_14px]"
-            onerror="this.onerror=null; this.src='https://placehold.co/600x800/EAE3D5/6D8772?text=Eduardo+%26+Alina';"
+            onerror="this.onerror=null; this.src='https://placehold.co/600x800/EAE3D5/6D8772?text=Alina+%26+Eduardo';"
           />
         </div>
 
@@ -444,7 +444,7 @@
           </div>
           <h3 class="font-serif text-3xl text-ink" data-i18n="confirm_title">Thank you for confirming!</h3>
           <p class="text-sm text-muted font-light" data-i18n="confirm_desc">
-            Your response has been saved in this preview. We cannot wait to celebrate on April 17!
+            Your response has been saved. We cannot wait to celebrate on April 17!
           </p>
           <div id="rsvp-summary" class="text-left bg-beige border border-sand rounded-xl p-4 text-xs sm:text-sm text-ink/90 space-y-1.5"></div>
           <button
@@ -463,24 +463,13 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="py-14 px-6 text-center bg-beige border-t border-sand">
     <p id="footer-names" class="font-serif text-2xl sm:text-3xl italic text-sage mb-2">
-      With love, Eduardo & Alina
+      With love, Alina & Eduardo
     </p>
     <p class="text-xs uppercase tracking-[0.22em] text-lavender">
       April 17 · Colleferro, Italy
     </p>
   </footer>
 
-  <!-- ==================== FLOATING CUSTOMIZE BUTTON ==================== -->
-  <button
-    type="button"
-    onclick="toggleEditor()"
-    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-sage text-beige text-xs uppercase tracking-[0.14em] shadow-lg hover:bg-lavender transition-colors"
-  >
-    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
-      <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931z"/>
-    </svg>
-    <span>Customize text</span>
-  </button>
   <div id="toast" class="hidden fixed bottom-20 right-5 z-50 px-4 py-2 rounded-full bg-sage text-beige text-xs shadow-md"></div>
 
   <!-- External JavaScript -->
