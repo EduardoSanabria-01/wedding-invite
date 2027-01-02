@@ -66,7 +66,6 @@
 
   <!-- ==================== HERO SECTION (ARCH EDITORIAL CARD) ==================== -->
   <section id="home" class="relative px-4 sm:px-6 py-12 sm:py-16 overflow-x-clip">
-    <!-- Botanical accents in the outer margins (desktop/tablet) -->
     <img
       src="images/botinical.webp"
       alt=""
@@ -77,11 +76,10 @@
       src="images/botinical.webp"
       alt=""
       aria-hidden="true"
-      class="pointer-events-none select-none hidden lg:block absolute bottom-8 -right-16 xl:right-4 w-72 xl:w-80 rotate-[168deg] -scale-x-100 opacity-60 z-0"
+      class="pointer-events-none select-none hidden lg:block absolute bottom-8 -right-16 xl:right-4 w-72 xl:w-80 rotate-180 opacity-60 z-0"
     />
 
     <div class="max-w-3xl mx-auto editorial-frame rounded-3xl bg-beige px-6 sm:px-12 py-12 sm:py-16 text-center relative overflow-hidden z-10">
-      <!-- Soft sage & light purple ambient accents -->
       <div class="pointer-events-none absolute -top-20 -left-20 w-64 h-64 rounded-full bg-sageLight/20 blur-3xl"></div>
       <div class="pointer-events-none absolute -bottom-24 -right-20 w-72 h-72 rounded-full bg-lavenderLight/30 blur-3xl"></div>
 
@@ -94,7 +92,6 @@
           ALINA <span class="italic text-lavender">&amp;</span> EDUARDO
         </h1>
 
-        <!-- Arch-framed couple photo -->
         <div class="arch-frame w-60 sm:w-72 md:w-80 aspect-[3/4] overflow-hidden bg-sand mb-8 p-1.5">
           <img
             id="couple-photo"
@@ -105,7 +102,6 @@
           />
         </div>
 
-        <!-- Botanical divider -->
         <div class="flex items-center justify-center gap-3 w-full max-w-sm mb-5">
           <span class="flex-1 hairline"></span>
           <svg class="w-5 h-5 text-sage" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
@@ -138,46 +134,44 @@
     </div>
   </section>
 
-  <!-- ==================== COUNTDOWN TIMER (EDITORIAL CARDS) ==================== -->
-  <section id="countdown" class="py-16 sm:py-20 px-6 bg-sand/40 border-y border-sageLight/25 relative overflow-hidden">
-    <div class="pointer-events-none absolute -top-16 -right-16 w-56 h-56 rounded-full bg-lavenderLight/20 blur-3xl"></div>
-    <div class="pointer-events-none absolute -bottom-16 -left-16 w-56 h-56 rounded-full bg-sageLight/20 blur-3xl"></div>
+  <!-- ==================== COUNTDOWN TIMER (ORGANIC RIBBON / ARCHES) ==================== -->
+  <section id="countdown" class="py-16 sm:py-20 px-6 relative overflow-hidden bg-gradient-to-b from-beige via-lavenderLight/20 to-sageLight/20 border-y border-sageLight/30">
+    <div class="pointer-events-none absolute -top-24 left-1/4 w-80 h-80 rounded-full bg-lavenderLight/35 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-24 right-1/4 w-80 h-80 rounded-full bg-sageLight/35 blur-3xl"></div>
 
-    <div class="max-w-3xl mx-auto text-center reveal relative z-10">
-      <p class="text-[11px] uppercase tracking-[0.28em] text-lavender mb-2">
-        Save the Date · 2027
+    <div class="max-w-4xl mx-auto text-center reveal relative z-10">
+      <p class="text-[11px] uppercase tracking-[0.3em] text-lavender mb-2">
+        17 April 2027 · Colleferro
       </p>
-      <p class="font-serif italic text-2xl sm:text-3xl text-sage mb-8" data-i18n="countdown_title">
+      <p class="font-serif italic text-3xl sm:text-4xl text-sage mb-10" data-i18n="countdown_title">
         Counting down to April 17
       </p>
 
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5">
-        <!-- Days -->
-        <div class="bg-beige/90 rounded-2xl py-6 px-3 border border-sageLight/50 shadow-sm flex flex-col items-center justify-center">
-          <span id="cd-days" class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-none tabular-nums">00</span>
-          <span class="w-6 h-px bg-sageLight/60 my-3"></span>
-          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-sage" data-i18n="cd_days">Days</span>
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-7">
+        <div class="group relative w-28 sm:w-32 h-36 sm:h-40 rounded-t-full rounded-b-3xl bg-gradient-to-b from-white/80 to-beige/90 border border-sage/35 shadow-sm flex flex-col items-center justify-center px-2">
+          <span id="cd-days" class="font-serif italic text-4xl sm:text-5xl text-sage leading-none tabular-nums">00</span>
+          <span class="mt-2 text-[10px] uppercase tracking-[0.26em] text-muted" data-i18n="cd_days">Days</span>
         </div>
 
-        <!-- Hours -->
-        <div class="bg-beige/90 rounded-2xl py-6 px-3 border border-lavenderLight/70 shadow-sm flex flex-col items-center justify-center">
-          <span id="cd-hours" class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-none tabular-nums">00</span>
-          <span class="w-6 h-px bg-lavenderLight/80 my-3"></span>
-          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-lavender" data-i18n="cd_hours">Hours</span>
+        <span class="hidden sm:inline-block font-serif italic text-2xl text-lavender/70">~</span>
+
+        <div class="group relative w-28 sm:w-32 h-36 sm:h-40 rounded-t-full rounded-b-3xl bg-gradient-to-b from-white/80 to-lavenderLight/25 border border-lavender/40 shadow-sm flex flex-col items-center justify-center px-2">
+          <span id="cd-hours" class="font-serif italic text-4xl sm:text-5xl text-lavender leading-none tabular-nums">00</span>
+          <span class="mt-2 text-[10px] uppercase tracking-[0.26em] text-muted" data-i18n="cd_hours">Hours</span>
         </div>
 
-        <!-- Minutes -->
-        <div class="bg-beige/90 rounded-2xl py-6 px-3 border border-sageLight/50 shadow-sm flex flex-col items-center justify-center">
-          <span id="cd-minutes" class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-none tabular-nums">00</span>
-          <span class="w-6 h-px bg-sageLight/60 my-3"></span>
-          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-sage" data-i18n="cd_minutes">Minutes</span>
+        <span class="hidden sm:inline-block font-serif italic text-2xl text-sage/70">~</span>
+
+        <div class="group relative w-28 sm:w-32 h-36 sm:h-40 rounded-t-full rounded-b-3xl bg-gradient-to-b from-white/80 to-sageLight/25 border border-sage/35 shadow-sm flex flex-col items-center justify-center px-2">
+          <span id="cd-minutes" class="font-serif italic text-4xl sm:text-5xl text-sage leading-none tabular-nums">00</span>
+          <span class="mt-2 text-[10px] uppercase tracking-[0.26em] text-muted" data-i18n="cd_minutes">Minutes</span>
         </div>
 
-        <!-- Seconds -->
-        <div class="bg-beige/90 rounded-2xl py-6 px-3 border border-lavenderLight/70 shadow-sm flex flex-col items-center justify-center">
-          <span id="cd-seconds" class="font-serif text-4xl sm:text-5xl font-normal text-ink leading-none tabular-nums">00</span>
-          <span class="w-6 h-px bg-lavenderLight/80 my-3"></span>
-          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-lavender" data-i18n="cd_seconds">Seconds</span>
+        <span class="hidden sm:inline-block font-serif italic text-2xl text-lavender/70">~</span>
+
+        <div class="group relative w-28 sm:w-32 h-36 sm:h-40 rounded-t-full rounded-b-3xl bg-gradient-to-b from-white/80 to-lavenderLight/25 border border-lavender/40 shadow-sm flex flex-col items-center justify-center px-2">
+          <span id="cd-seconds" class="font-serif italic text-4xl sm:text-5xl text-lavender leading-none tabular-nums">00</span>
+          <span class="mt-2 text-[10px] uppercase tracking-[0.26em] text-muted" data-i18n="cd_seconds">Seconds</span>
         </div>
       </div>
     </div>
@@ -185,18 +179,17 @@
 
   <!-- ==================== CEREMONY & RECEPTION ==================== -->
   <section id="details" class="relative py-20 px-6 overflow-x-clip">
-    <!-- Flores superpuestas por encima de los cuadros (desktop) -->
     <img
       src="images/flowers.png"
       alt=""
       aria-hidden="true"
-      class="pointer-events-none select-none hidden lg:block absolute top-32 -left-36 xl:-left-24 w-[360px] xl:w-[420px] rotate-180 -scale-y-100 opacity-75 z-30"
+      class="pointer-events-none select-none hidden lg:block absolute top-32 -left-36 xl:-left-24 w-[360px] xl:w-[420px] rotate-180 -scale-y-100 opacity-90 z-30"
     />
     <img
       src="images/flowers.png"
       alt=""
       aria-hidden="true"
-      class="pointer-events-none select-none hidden lg:block absolute top-32 -right-36 xl:-right-24 w-[360px] xl:w-[420px] -rotate-90 -scale-y-100 opacity-75 z-30"
+      class="pointer-events-none select-none hidden lg:block absolute top-32 -right-36 xl:-right-24 w-[360px] xl:w-[420px] -rotate-90 -scale-y-100 opacity-90 z-30"
     />
 
     <div class="max-w-5xl mx-auto relative z-10">
@@ -210,14 +203,12 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Ceremony Card -->
         <div class="reveal relative bg-beige rounded-2xl p-8 sm:p-10 border border-sageLight/50 shadow-sm flex flex-col items-center text-center min-h-[340px]">
-          <!-- Versión móvil sutil en esquina superior izquierda -->
           <img
             src="images/flowers.png"
             alt=""
             aria-hidden="true"
-            class="pointer-events-none select-none lg:hidden absolute -top-5 -left-5 w-24 rotate-90 opacity-60 z-20"
+            class="pointer-events-none select-none lg:hidden absolute -top-6 -left-6 w-28 rotate-90 opacity-85 z-30"
           />
           <div class="w-12 h-12 rounded-full bg-sageLight/25 flex items-center justify-center text-sage mb-6 relative z-10">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
@@ -250,14 +241,12 @@
           </a>
         </div>
 
-        <!-- Reception Card -->
         <div class="reveal relative bg-beige rounded-2xl p-8 sm:p-10 border border-lavenderLight/70 shadow-sm flex flex-col items-center text-center min-h-[340px]">
-          <!-- Versión móvil sutil en esquina inferior derecha -->
           <img
             src="images/flowers.png"
             alt=""
             aria-hidden="true"
-            class="pointer-events-none select-none lg:hidden absolute -bottom-5 -right-5 w-24 -rotate-90 -scale-y-100 opacity-60 z-20"
+            class="pointer-events-none select-none lg:hidden absolute -bottom-6 -right-6 w-28 -rotate-90 -scale-y-100 opacity-85 z-30"
           />
           <div class="w-12 h-12 rounded-full bg-lavenderLight/35 flex items-center justify-center text-lavender mb-6 relative z-10">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
@@ -290,7 +279,6 @@
         </div>
       </div>
 
-      <!-- Dress Code Banner -->
       <div class="reveal mt-10 bg-sand/70 rounded-2xl p-6 text-center border border-sageLight/35">
         <p class="text-xs uppercase tracking-[0.22em] text-sage mb-1.5" data-i18n="dresscode_label">
           Dress Code
@@ -304,11 +292,10 @@
 
   <!-- ==================== SCHEDULE (BOTANICAL ITINERARY) ==================== -->
   <section id="schedule" class="py-20 px-6 bg-sageLight/15 border-y border-sageLight/30 relative overflow-hidden">
-    <!-- Subtle ambient botanical wash -->
     <div class="pointer-events-none absolute top-0 left-0 w-72 h-72 rounded-full bg-sageLight/15 blur-3xl"></div>
     <div class="pointer-events-none absolute bottom-0 right-0 w-72 h-72 rounded-full bg-lavenderLight/20 blur-3xl"></div>
 
-    <!-- Botanical watercolor accents around itinerary -->
+    <!-- Flores INTACTAS -->
     <img
       src="images/botinical.webp"
       alt=""
@@ -322,7 +309,17 @@
       class="pointer-events-none select-none hidden sm:block absolute -bottom-14 -left-16 md:left-2 lg:left-10 w-64 md:w-80 -rotate-[105deg] opacity-55 z-0"
     />
 
-    <div class="max-w-lg mx-auto rounded-3xl px-6 py-10 relative z-10">
+    <!-- Imagen COMPLETA sin caja, borde ni sombra -->
+    <div class="pointer-events-none select-none hidden md:block absolute bottom-8 right-2 lg:right-8 w-60 lg:w-72 rotate-2 z-10">
+      <img
+        src="images/Alina3.png"
+        alt="Alina &amp; Eduardo"
+        class="w-full h-auto object-contain bg-transparent"
+        onerror="this.onerror=null; this.src='images/alina.jpeg';"
+      />
+    </div>
+
+    <div class="max-w-lg mx-auto rounded-3xl px-6 py-10 relative z-20">
       <div class="text-center mb-14 reveal">
         <p class="text-xs uppercase tracking-[0.25em] text-sage mb-3" data-i18n="schedule_eyebrow">
           Order of Events
@@ -333,7 +330,6 @@
       </div>
 
       <div class="space-y-0">
-        <!-- 1. Arrival -->
         <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
           <div class="flex justify-center py-5 text-sage">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
@@ -352,7 +348,6 @@
           </div>
         </div>
 
-        <!-- 2. Ceremony -->
         <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
           <div class="flex justify-center py-5 text-lavender">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
@@ -372,7 +367,6 @@
           </div>
         </div>
 
-        <!-- 3. Aperitivo -->
         <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
           <div class="flex justify-center py-5 text-sage">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
@@ -391,7 +385,6 @@
           </div>
         </div>
 
-        <!-- 4. Dinner -->
         <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
           <div class="flex justify-center py-5 text-lavender">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
@@ -410,7 +403,6 @@
           </div>
         </div>
 
-        <!-- 5. Party -->
         <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
           <div class="flex justify-center py-5 text-sage">
             <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
