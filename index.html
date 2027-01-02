@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alina & Eduardo — Wedding Invitation</title>
+  <title>Alina &amp; Eduardo — Wedding Invitation</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Cormorant Garamond (serif) & Inter (sans-serif) -->
@@ -43,7 +43,7 @@
   <header class="sticky top-0 z-40 w-full bg-beige/90 backdrop-blur-md border-b border-sand">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
       <a href="#home" id="header-monogram" class="font-serif text-xl sm:text-2xl tracking-wide text-sage whitespace-nowrap">
-        A & E
+        A &amp; E
       </a>
 
       <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.2em] text-muted">
@@ -65,8 +65,22 @@
   </header>
 
   <!-- ==================== HERO SECTION (ARCH EDITORIAL CARD) ==================== -->
-  <section id="home" class="px-4 sm:px-6 py-12 sm:py-16">
-    <div class="max-w-3xl mx-auto editorial-frame rounded-3xl bg-beige px-6 sm:px-12 py-12 sm:py-16 text-center relative overflow-hidden">
+  <section id="home" class="relative px-4 sm:px-6 py-12 sm:py-16 overflow-x-clip">
+    <!-- Botanical accents in the outer margins (desktop/tablet) -->
+    <img
+      src="images/botinical.webp"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none select-none hidden lg:block absolute top-10 -left-16 xl:left-4 w-72 xl:w-80 -rotate-12 opacity-65 z-0"
+    />
+    <img
+      src="images/botinical.webp"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none select-none hidden lg:block absolute bottom-8 -right-16 xl:right-4 w-72 xl:w-80 rotate-[168deg] -scale-x-100 opacity-60 z-0"
+    />
+
+    <div class="max-w-3xl mx-auto editorial-frame rounded-3xl bg-beige px-6 sm:px-12 py-12 sm:py-16 text-center relative overflow-hidden z-10">
       <!-- Soft sage & light purple ambient accents -->
       <div class="pointer-events-none absolute -top-20 -left-20 w-64 h-64 rounded-full bg-sageLight/20 blur-3xl"></div>
       <div class="pointer-events-none absolute -bottom-24 -right-20 w-72 h-72 rounded-full bg-lavenderLight/30 blur-3xl"></div>
@@ -77,7 +91,7 @@
         </p>
 
         <h1 id="display-names" class="font-serif text-4xl sm:text-6xl md:text-7xl font-normal tracking-wide text-ink leading-[1.06] mb-8">
-          ALINA <span class="italic text-lavender">&</span> EDUARDO
+          ALINA <span class="italic text-lavender">&amp;</span> EDUARDO
         </h1>
 
         <!-- Arch-framed couple photo -->
@@ -85,7 +99,7 @@
           <img
             id="couple-photo"
             src="images/alina.jpeg"
-            alt="Alina & Eduardo"
+            alt="Alina &amp; Eduardo"
             class="w-full h-full object-cover object-center rounded-[9999px_9999px_14px_14px]"
             onerror="this.onerror=null; this.src='https://placehold.co/600x800/EAE3D5/6D8772?text=Alina+%26+Eduardo';"
           />
@@ -125,27 +139,30 @@
   </section>
 
   <!-- ==================== COUNTDOWN TIMER ==================== -->
-  <section id="countdown" class="py-14 px-6 bg-sand/60 border-y border-sageLight/30">
-    <div class="max-w-3xl mx-auto text-center reveal">
-      <p class="text-xs uppercase tracking-[0.25em] text-sage mb-7" data-i18n="countdown_title">
+  <section id="countdown" class="py-16 px-6 bg-sand/40 border-y border-sageLight/25">
+    <div class="max-w-2xl mx-auto text-center reveal">
+      <p class="font-serif italic text-xl sm:text-2xl text-sage mb-6" data-i18n="countdown_title">
         Counting down to April 17
       </p>
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8">
-        <div class="bg-beige/90 rounded-2xl py-5 px-3 border border-lavenderLight/50">
-          <span id="cd-days" class="font-serif text-4xl sm:text-5xl text-ink">00</span>
-          <span class="block text-[11px] uppercase tracking-[0.2em] text-muted mt-2" data-i18n="cd_days">Days</span>
+      <div class="flex items-center justify-center gap-4 sm:gap-8">
+        <div class="text-center">
+          <span id="cd-days" class="font-serif text-4xl sm:text-6xl font-normal text-ink leading-none">00</span>
+          <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-muted mt-2" data-i18n="cd_days">Days</span>
         </div>
-        <div class="bg-beige/90 rounded-2xl py-5 px-3 border border-sageLight/40">
-          <span id="cd-hours" class="font-serif text-4xl sm:text-5xl text-ink">00</span>
-          <span class="block text-[11px] uppercase tracking-[0.2em] text-muted mt-2" data-i18n="cd_hours">Hours</span>
+        <span class="text-lavender/60 text-2xl sm:text-3xl font-serif pb-5">·</span>
+        <div class="text-center">
+          <span id="cd-hours" class="font-serif text-4xl sm:text-6xl font-normal text-ink leading-none">00</span>
+          <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-muted mt-2" data-i18n="cd_hours">Hours</span>
         </div>
-        <div class="bg-beige/90 rounded-2xl py-5 px-3 border border-lavenderLight/50">
-          <span id="cd-minutes" class="font-serif text-4xl sm:text-5xl text-ink">00</span>
-          <span class="block text-[11px] uppercase tracking-[0.2em] text-muted mt-2" data-i18n="cd_minutes">Minutes</span>
+        <span class="text-lavender/60 text-2xl sm:text-3xl font-serif pb-5">·</span>
+        <div class="text-center">
+          <span id="cd-minutes" class="font-serif text-4xl sm:text-6xl font-normal text-ink leading-none">00</span>
+          <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-muted mt-2" data-i18n="cd_minutes">Minutes</span>
         </div>
-        <div class="bg-beige/90 rounded-2xl py-5 px-3 border border-sageLight/40">
-          <span id="cd-seconds" class="font-serif text-4xl sm:text-5xl text-ink">00</span>
-          <span class="block text-[11px] uppercase tracking-[0.2em] text-muted mt-2" data-i18n="cd_seconds">Seconds</span>
+        <span class="text-lavender/60 text-2xl sm:text-3xl font-serif pb-5">·</span>
+        <div class="text-center">
+          <span id="cd-seconds" class="font-serif text-4xl sm:text-6xl font-normal text-ink leading-none">00</span>
+          <span class="block text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-muted mt-2" data-i18n="cd_seconds">Seconds</span>
         </div>
       </div>
     </div>
@@ -156,10 +173,10 @@
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-14 reveal">
         <p class="text-xs uppercase tracking-[0.25em] text-lavender mb-3" data-i18n="details_eyebrow">
-          When & Where
+          When &amp; Where
         </p>
         <h2 class="font-serif text-4xl sm:text-5xl text-ink" data-i18n="details_title">
-          Ceremony & Reception
+          Ceremony &amp; Reception
         </h2>
       </div>
 
@@ -206,13 +223,13 @@
             </svg>
           </div>
           <h3 class="font-serif text-2xl sm:text-3xl text-ink mb-2" data-i18n="reception_title">
-            Reception & Dinner
+            Reception &amp; Dinner
           </h3>
           <p id="display-reception-time" class="text-xs uppercase tracking-[0.2em] text-lavender mb-5">
             2:00 PM
           </p>
           <p id="display-reception-venue" class="font-medium text-ink mb-1">
-            Villa & Trattoria del Borgo
+            Villa &amp; Trattoria del Borgo
           </p>
           <p id="display-reception-address" class="text-sm text-muted font-light mb-8">
             Via Roma · Colleferro / Rome, Italy
@@ -236,54 +253,137 @@
           Dress Code
         </p>
         <p class="font-serif text-xl sm:text-2xl text-ink" data-i18n="dresscode_value">
-          Garden Chic · Sage, Beige & Soft Lavender Accents
+          Garden Chic · Sage, Beige &amp; Soft Lavender Accents
         </p>
       </div>
     </div>
   </section>
 
-  <!-- ==================== SCHEDULE ==================== -->
-  <section id="schedule" class="py-20 px-6 bg-sand/50 border-y border-lavenderLight/40">
-    <div class="max-w-3xl mx-auto">
+  <!-- ==================== SCHEDULE (BOTANICAL ITINERARY) ==================== -->
+  <section id="schedule" class="py-20 px-6 bg-sageLight/15 border-y border-sageLight/30 relative overflow-hidden">
+    <!-- Subtle ambient botanical wash -->
+    <div class="pointer-events-none absolute top-0 left-0 w-72 h-72 rounded-full bg-sageLight/15 blur-3xl"></div>
+    <div class="pointer-events-none absolute bottom-0 right-0 w-72 h-72 rounded-full bg-lavenderLight/20 blur-3xl"></div>
+
+    <!-- Botanical watercolor accents around itinerary -->
+    <img
+      src="images/botinical.webp"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none select-none hidden sm:block absolute -top-14 -right-16 md:right-2 lg:right-10 w-64 md:w-80 rotate-[75deg] opacity-55 z-0"
+    />
+    <img
+      src="images/botinical.webp"
+      alt=""
+      aria-hidden="true"
+      class="pointer-events-none select-none hidden sm:block absolute -bottom-14 -left-16 md:left-2 lg:left-10 w-64 md:w-80 -rotate-[105deg] opacity-55 z-0"
+    />
+
+    <div class="max-w-lg mx-auto rounded-3xl px-6 py-10 relative z-10">
       <div class="text-center mb-14 reveal">
         <p class="text-xs uppercase tracking-[0.25em] text-sage mb-3" data-i18n="schedule_eyebrow">
           Order of Events
         </p>
         <h2 class="font-serif text-4xl sm:text-5xl text-ink" data-i18n="schedule_title">
-          Day Schedule
+          Itinerary
         </h2>
       </div>
 
-      <div class="relative border-l border-sageLight ml-4 sm:ml-8 space-y-10">
-        <div class="reveal relative pl-8 sm:pl-10">
-          <span class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-sage"></span>
-          <p class="text-xs uppercase tracking-[0.2em] text-sage mb-1">11:00 AM</p>
-          <h3 class="font-serif text-2xl text-ink" data-i18n="tl_1_title">Guest Arrival</h3>
-          <p class="text-sm text-muted font-light mt-1" data-i18n="tl_1_desc">Welcome greetings before the ceremony begins.</p>
+      <div class="space-y-0">
+        <!-- 1. Arrival -->
+        <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
+          <div class="flex justify-center py-5 text-sage">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4.5-3.5-7-7-7-11a7 7 0 0114 0c0 4-2.5 7.5-7 11z"/>
+              <circle cx="12" cy="10" r="2.2"/>
+            </svg>
+          </div>
+          <div class="relative flex justify-center h-full">
+            <div class="w-px bg-sageLight/60 h-full"></div>
+            <span class="w-2 h-2 rounded-full bg-sage absolute top-1/2 -translate-y-1/2"></span>
+          </div>
+          <div class="pl-4 py-5">
+            <p class="text-xs uppercase tracking-[0.18em] text-sage font-medium">11:00 AM</p>
+            <h3 class="font-serif text-2xl text-ink leading-tight" data-i18n="tl_1_title">Guest Arrival</h3>
+            <p class="text-xs text-muted font-light mt-0.5" data-i18n="tl_1_desc">Welcome greetings before the ceremony begins.</p>
+          </div>
         </div>
-        <div class="reveal relative pl-8 sm:pl-10">
-          <span class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-lavender"></span>
-          <p class="text-xs uppercase tracking-[0.2em] text-lavender mb-1">11:30 AM</p>
-          <h3 class="font-serif text-2xl text-ink" data-i18n="tl_2_title">Civil Ceremony</h3>
-          <p class="text-sm text-muted font-light mt-1" data-i18n="tl_2_desc">Exchanging vows surrounded by family and friends.</p>
+
+        <!-- 2. Ceremony -->
+        <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
+          <div class="flex justify-center py-5 text-lavender">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+              <circle cx="9" cy="13" r="4.5"/>
+              <circle cx="15" cy="13" r="4.5"/>
+              <path stroke-linecap="round" d="M12 5l1 2h-2l1-2z"/>
+            </svg>
+          </div>
+          <div class="relative flex justify-center h-full">
+            <div class="w-px bg-sageLight/60 h-full"></div>
+            <span class="w-2 h-2 rounded-full bg-lavender absolute top-1/2 -translate-y-1/2"></span>
+          </div>
+          <div class="pl-4 py-5">
+            <p class="text-xs uppercase tracking-[0.18em] text-lavender font-medium">11:30 AM</p>
+            <h3 class="font-serif text-2xl text-ink leading-tight" data-i18n="tl_2_title">Civil Ceremony</h3>
+            <p class="text-xs text-muted font-light mt-0.5" data-i18n="tl_2_desc">Exchanging vows surrounded by family and friends.</p>
+          </div>
         </div>
-        <div class="reveal relative pl-8 sm:pl-10">
-          <span class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-sage"></span>
-          <p class="text-xs uppercase tracking-[0.2em] text-sage mb-1">12:30 PM</p>
-          <h3 class="font-serif text-2xl text-ink" data-i18n="tl_3_title">Aperitivo & Bites</h3>
-          <p class="text-sm text-muted font-light mt-1" data-i18n="tl_3_desc">Champagne toast, candid photos, and light bites.</p>
+
+        <!-- 3. Aperitivo -->
+        <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
+          <div class="flex justify-center py-5 text-sage">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 4h8l-1 6a3 3 0 01-6 0L8 4z"/>
+              <path stroke-linecap="round" d="M12 13v7m-3.5 0h7"/>
+            </svg>
+          </div>
+          <div class="relative flex justify-center h-full">
+            <div class="w-px bg-sageLight/60 h-full"></div>
+            <span class="w-2 h-2 rounded-full bg-sage absolute top-1/2 -translate-y-1/2"></span>
+          </div>
+          <div class="pl-4 py-5">
+            <p class="text-xs uppercase tracking-[0.18em] text-sage font-medium">12:30 PM</p>
+            <h3 class="font-serif text-2xl text-ink leading-tight" data-i18n="tl_3_title">Aperitivo &amp; Bites</h3>
+            <p class="text-xs text-muted font-light mt-0.5" data-i18n="tl_3_desc">Champagne toast, candid photos, and light bites.</p>
+          </div>
         </div>
-        <div class="reveal relative pl-8 sm:pl-10">
-          <span class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-lavender"></span>
-          <p class="text-xs uppercase tracking-[0.2em] text-lavender mb-1">2:00 PM</p>
-          <h3 class="font-serif text-2xl text-ink" data-i18n="tl_4_title">Wedding Dinner</h3>
-          <p class="text-sm text-muted font-light mt-1" data-i18n="tl_4_desc">A relaxed, joyful meal shared together.</p>
+
+        <!-- 4. Dinner -->
+        <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
+          <div class="flex justify-center py-5 text-lavender">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="5"/>
+              <path stroke-linecap="round" d="M4 7v10M4 7c1.2 0 1.8 1.5 1.8 3S5.2 13 4 13M20 7v10M18.5 7v3a1.5 1.5 0 003 0V7"/>
+            </svg>
+          </div>
+          <div class="relative flex justify-center h-full">
+            <div class="w-px bg-sageLight/60 h-full"></div>
+            <span class="w-2 h-2 rounded-full bg-lavender absolute top-1/2 -translate-y-1/2"></span>
+          </div>
+          <div class="pl-4 py-5">
+            <p class="text-xs uppercase tracking-[0.18em] text-lavender font-medium">2:00 PM</p>
+            <h3 class="font-serif text-2xl text-ink leading-tight" data-i18n="tl_4_title">Wedding Dinner</h3>
+            <p class="text-xs text-muted font-light mt-0.5" data-i18n="tl_4_desc">A relaxed, joyful meal shared together.</p>
+          </div>
         </div>
-        <div class="reveal relative pl-8 sm:pl-10">
-          <span class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-sage"></span>
-          <p class="text-xs uppercase tracking-[0.2em] text-sage mb-1">5:30 PM</p>
-          <h3 class="font-serif text-2xl text-ink" data-i18n="tl_5_title">Music & Dancing</h3>
-          <p class="text-sm text-muted font-light mt-1" data-i18n="tl_5_desc">Celebrating on the dance floor until evening.</p>
+
+        <!-- 5. Party -->
+        <div class="reveal grid grid-cols-[56px_28px_1fr] items-center">
+          <div class="flex justify-center py-5 text-sage">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.3" viewBox="0 0 24 24">
+              <circle cx="12" cy="13" r="6"/>
+              <path stroke-linecap="round" d="M12 3v4M9 13h6M12 7v12"/>
+            </svg>
+          </div>
+          <div class="relative flex justify-center h-full">
+            <div class="w-px bg-sageLight/60 h-full"></div>
+            <span class="w-2 h-2 rounded-full bg-sage absolute top-1/2 -translate-y-1/2"></span>
+          </div>
+          <div class="pl-4 py-5">
+            <p class="text-xs uppercase tracking-[0.18em] text-sage font-medium">5:30 PM</p>
+            <h3 class="font-serif text-2xl text-ink leading-tight" data-i18n="tl_5_title">Music &amp; Dancing</h3>
+            <p class="text-xs text-muted font-light mt-0.5" data-i18n="tl_5_desc">Celebrating on the dance floor until evening.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -297,7 +397,7 @@
           Getting There
         </p>
         <h2 class="font-serif text-4xl sm:text-5xl text-ink" data-i18n="travel_title">
-          Travel & Venue Notes
+          Travel &amp; Venue Notes
         </h2>
       </div>
 
@@ -311,7 +411,7 @@
         <div class="reveal rounded-2xl bg-sand/50 border border-lavenderLight/50 p-6">
           <h3 class="font-serif text-2xl text-lavender mb-2" data-i18n="travel_2_title">Where to Stay</h3>
           <p class="text-sm text-muted font-light leading-relaxed" data-i18n="travel_2_desc">
-            Boutique hotels and B&Bs are available near Colleferro and along the Castelli Romani hills.
+            Boutique hotels and B&amp;Bs are available near Colleferro and along the Castelli Romani hills.
           </p>
         </div>
         <div class="reveal rounded-2xl bg-sand/50 border border-sageLight/40 p-6">
@@ -463,7 +563,7 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="py-14 px-6 text-center bg-beige border-t border-sand">
     <p id="footer-names" class="font-serif text-2xl sm:text-3xl italic text-sage mb-2">
-      With love, Alina & Eduardo
+      With love, Alina &amp; Eduardo
     </p>
     <p class="text-xs uppercase tracking-[0.22em] text-lavender">
       April 17 · Colleferro, Italy
@@ -476,3 +576,4 @@
   <script src="scripts/app.js"></script>
 </body>
 </html>
+```[cite: 4, 5, 6]
